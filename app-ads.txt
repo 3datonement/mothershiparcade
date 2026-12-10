@@ -1,4 +1,4 @@
-# app-ads.txt — Mothership Games
-# Declared website: https://mothershipgames.io
+# app-ads.txt — Mothership Arcade
+# Declared website: https://mothershiparcade.com
 # Authorized reseller for this app's ad inventory:
 google.com, pub-6357905382519638, DIRECT, f08c47fec0942fa0
